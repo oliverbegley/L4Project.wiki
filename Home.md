@@ -1,7 +1,6 @@
 
 ComFact Wiki Homepage
 
-* Timeline
-* Design
+* [Timeline] (https://github.com/oliverbegley/L4Project/wiki/Timeline)
+* [Design](https://github.com/oliverbegley/L4Project/wiki/Design)
 * [Meetings](https://github.com/oliverbegley/L4Project/wiki/Meetings)
-
