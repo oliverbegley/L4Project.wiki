@@ -1,5 +1,5 @@
 
-## ComFact Wiki Homepage
+## ComFact Wiki
 ### A crowd sourced fact checking website
 ***
 * [Timeline](https://github.com/oliverbegley/L4Project/wiki/Timeline)
